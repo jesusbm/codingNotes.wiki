@@ -17,5 +17,12 @@ fun main(args: Array<String>) {
 ```
 
 To compile this file: `kotlinc MyTest.kt`
+
 To run this program: `kotlin MyTestKt`
+
+Usually you want to add some libraries to your programs, so you can download their jar files and  or delegate this to a program like gradle. This last option is recommended because gradle has a lot of nice features out of the box like git repository configuration, automated dependency management and a set of very useful predefined tasks (build, run, clean, etc).
+
+To install gradle you can follow the instructions on this page:
+
+[Installing gradle](https://gradle.org/install/)
 
