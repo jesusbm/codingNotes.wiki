@@ -37,3 +37,11 @@ Or simply
 and follow the steps shown in the console.
 
 I think letting gradle build the project structure is the best option, because it generates the `gradle.build` script.
+
+As a comment, if you want the execution of gradle commands to be faster is recommended to configure gradle as a deamon. You can achieve this adding the following line:
+
+`org.gradle.daemon=true`
+
+to the file
+
+~/.gradle/gradle.properties
