@@ -36,4 +36,4 @@ Or simply
 
 and follow the steps shown in the console.
 
-
+I think letting gradle build the project structure is the best option, because it generates the `gradle.build` script.
